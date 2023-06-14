@@ -66,3 +66,9 @@ class TokenSerializer(serializers.ModelSerializer):
             return {
                 'role': 'read_only',
             }
+
+
+class AccessSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = models.Access
+        fields = '__all__'
